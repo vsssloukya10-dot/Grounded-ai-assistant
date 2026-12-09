@@ -1,0 +1,35 @@
+
+{
+  "topics": [
+    {
+      "name": "password security",
+      "keywords": ["password", "strong password", "password security"],
+      "answer": "A strong password should be long, unique, and difficult to guess. Use a different password for each account and enable two-factor authentication."
+    },
+    {
+      "name": "phishing",
+      "keywords": ["phishing", "fake email", "suspicious email"],
+      "answer": "Phishing is a cyberattack in which someone uses deceptive messages or websites to trick people into sharing sensitive information. Check the sender, avoid suspicious links, and never share passwords or OTPs."
+    },
+    {
+      "name": "firewall",
+      "keywords": ["firewall", "network protection"],
+      "answer": "A firewall monitors and controls incoming and outgoing network traffic based on security rules. It helps protect devices and networks from unauthorized access."
+    },
+    {
+      "name": "encryption",
+      "keywords": ["encryption", "encrypted", "decryption"],
+      "answer": "Encryption converts readable information into an encoded form so that only someone with the correct key can read it. It helps protect data confidentiality."
+    },
+    {
+      "name": "two factor authentication",
+      "keywords": ["two factor", "2fa", "authentication"],
+      "answer": "Two-factor authentication adds another verification step to a login. It makes accounts more secure even if a password is compromised."
+    },
+    {
+      "name": "malware protection",
+      "keywords": ["malware", "antivirus", "malware protection"],
+      "answer": "Malware is software designed to harm or misuse devices and data. Keep software updated, use trusted security tools, and avoid unknown downloads."
+    }
+  ]
+}
